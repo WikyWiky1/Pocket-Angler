@@ -1,8 +1,8 @@
-Lullwater - Copyright (c) 2026 WikyWiky Studios
+Lull Water - Copyright (c) 2026 WikyWiky Studios
 
 This game uses the open source work below. Each licence allows this use, including commercial use.
 
-=== three.js 0.180.0 (loaded from cdn.jsdelivr.net) ===
+=== three.js 0.180.0 (the parts this game uses are built into index.html) ===
 The MIT License
 
 Copyright © 2010-2025 three.js authors
